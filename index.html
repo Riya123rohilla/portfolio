@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riya Rohilla — Frontend Developer </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero section">
+      <div class="hero-inner">
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="image.png" alt="Riya Rohilla" class="profile-img">
+          </div>
+        </div>
+        <div class="hero-content">
+          <h1 class="name-3d" aria-label="Riya Rohilla">Riya Rohilla</h1>
+          <p class="tagline">Frontend Developer </p>
+          <p class="hero-sub">BCA student with a strong foundation in HTML5, CSS3, JavaScript (ES6+), and React.js, focused on building modular, component-based user interfaces.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+             I’m Riya Rohilla, a BCA student and frontend developer with a strong foundation in HTML5, CSS3, JavaScript (ES6+), and React.js. I focus on building clean, structured, and user-centric interfaces with an emphasis on code quality and maintainability.
+            </p>
+            <p>
+              My journey began with mastering core web technologies and gradually expanding into component-based UI development, DOM manipulation, and state-driven applications. Alongside frontend development, I actively strengthen my skills in Python programming and Data Structures & Algorithms (DSA) to improve logical thinking and problem-solving efficiency.
+            </p>
+            <p>
+              I believe in learning by building, applying concepts through real-world projects, and continuously improving my technical depth through consistent practice and implementation.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>Experience</h3>
+              <p> Training & Placemenet Council • Leading Hackhathon • Creative Media Intern • Outreach Facilitator</p>
+            </div>
+            <div class="stat">
+              <h3>Focus</h3>
+              <p>Frontend Development • DOM Manipulation • Algorithmic Thinking</p>
+            </div>
+            <div class="stat">
+              <h3>Approach</h3>
+              <p>Hands-on projects, consistency, and growth mindset</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-wrap">
+          <div class="skills-grid">
+            <!-- Technical skills -->
+            <div class="skill-column">
+              <h3 class="subheading">Technical</h3>
+              <div class="cards">
+                <div class="skill-card tilt" data-tilt>
+                  <h4>HTML</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>CSS</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>JavaScript</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>React JS </h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>Git & GitHub</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>Python</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>Bootstrap</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>Node JS</h4>
+                </div>
+                <div class="skill-card tilt" data-tilt>
+                  <h4>Tailwind CSS</h4>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soft skills -->
+            <div class="skill-column">
+              <h3 class="subheading">Soft Skills</h3>
+              <div class="cards">
+                <div class="skill-card softer" data-tilt>
+                  <h4>Strong Communication & Presentation Skills</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Problem-Solving & Analytical Thinking</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Team Collaboration & Coordination</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Time Management & Adaptability</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Leadership & Ownership Mindset</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Active Listening & Feedback Receptiveness</h4>
+                </div>
+                <div class="skill-card softer" data-tilt>
+                  <h4>Continuous Learning & Self-Motivation</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="muted">Selected projects that highlight practical learning and problem solving.</p>
+        <div class="projects-grid">
+          <!-- Project Card -->
+          <article class="project-card tilt" data-tilt>
+            <div class="project-inner">
+              <h3>World Countries Data Website</h3>
+              <p class="proj-desc">Search, filter, sort countries and visualize data using charts.</p>
+              <ul class="proj-features">
+                <li>Search & filter by region</li>
+                <li>Sortable tables</li>
+                <li>Charts for population & area</li>
+              </ul>
+              <p class="proj-stack">Stack: HTML, CSS, JavaScript, Chart.js</p>
+              <div class="proj-links">
+                <a href="https://domproject.netlify.app/" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/>
+                    <path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/>
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/Riya123rohilla/worldcountriesdata.git" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt" data-tilt>
+            <div class="project-inner">
+              <h3>E-commerce Shoes Website</h3>
+              <p class="proj-desc">A DOM-driven cart experience showcasing product selection and cart logic.</p>
+              <ul class="proj-features">
+                <li>Product listing & filter</li>
+                <li>Client-side cart operations</li>
+                <li>Cart state persisted per session</li>
+              </ul>
+              <p class="proj-stack">Stack: HTML, CSS, JavaScript</p>
+              <div class="proj-links">
+                <a href="https://websiteshoe.netlify.app/" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/>
+                    <path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/>
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/Riya123rohilla/e-commerce.git" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card tilt" data-tilt>
+            <div class="project-inner">
+              <h3>Morse Code Translator</h3>
+              <p class="proj-desc">Encode and decode messages into Morse code with interactive UI.</p>
+              <ul class="proj-features">
+                <li>Encode / decode</li>
+                <li>Visual & audio feedback</li>
+              </ul>
+              <p class="proj-stack">Stack: HTML, CSS, JavaScript</p>
+              <div class="proj-links">
+                <a href="https://morsecodetranslato.netlify.app/" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/>
+                    <path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/>
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/Riya123rohilla/Morsecodetranslator.git" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & ROLES -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <h2>Experience & Roles</h2>
+        <p class="muted">Technical roles and leadership experiences that shaped my growth.</p>
+        <div class="experience-grid">
+          
+          <!-- Experience Card 1: TNP Council Member -->
+          <article class="experience-card tilt" data-tilt>
+            <div class="exp-header">
+              <h3>Training & Placement (TNP) Council Member</h3>
+            </div>
+            <ul class="exp-highlights">
+              <li>Contributed to placement-oriented technical initiatives and peer learning activities.</li>
+              <li>Coordinated with teams to support interview preparation and skill development.</li>
+              <li>Strengthened leadership, communication, and organizational skills in a technical environment.</li>
+            </ul>
+          </article>
+
+          <!-- Experience Card 2: Hackathon Leadership -->
+          <article class="experience-card tilt" data-tilt>
+            <div class="exp-header">
+              <h3>Hackathon Leadership Experience</h3>
+            </div>
+            <ul class="exp-highlights">
+              <li>Led teams in multiple hackathons, managing task distribution and technical collaboration.</li>
+              <li>Applied problem-solving and frontend skills to build functional project solutions.</li>
+              <li>Gained experience working under time constraints and real-world problem statements.</li>
+            </ul>
+          </article>
+
+          <!-- Experience Card 3: Real-World Project Work -->
+          <article class="experience-card tilt" data-tilt>
+            <div class="exp-header">
+              <h3>Selected for Real-World Project Work</h3>
+            </div>
+            <ul class="exp-highlights">
+              <li>Selected to work on real-world, problem-focused projects based on performance and skills.</li>
+              <li>Implemented frontend features using HTML, CSS, JavaScript and React JS.</li>
+              <li>Improved understanding of project requirements, debugging, and iterative development.</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section reveal">
+      <div class="container">
+        <h2>Learning & Achievements</h2>
+        <p class="muted">Recognition and milestones in my academic and professional journey.</p>
+        <div class="achievements-grid">
+          
+          <!-- Achievement Card 1: BCA Scholarship -->
+          <article class="achievement-card tilt" data-tilt>
+            <div class="ach-header">
+              <h3>BCA Scholarship – Navgurukul</h3>
+            </div>
+            <p class="ach-description">
+              Awarded a merit-based scholarship for the BCA program at Navgurukul.
+              Recognized for academic performance and consistent learning progress.
+            </p>
+          </article>
+
+          <!-- Achievement Card 2: Internship Completion -->
+          <article class="achievement-card tilt" data-tilt>
+            <div class="ach-header">
+              <h3>Internship Completion</h3>
+            </div>
+            <p class="ach-description">
+              Successfully completed a 2-month internship as a Creative Media Intern.
+              Contributed to digital content creation, visual design, and media initiatives.
+            </p>
+          </article>
+
+          <!-- Achievement Card 3: AI Certifications -->
+          <article class="achievement-card tilt" data-tilt>
+            <div class="ach-header">
+              <h3>AI Certifications</h3>
+            </div>
+            <p class="ach-description">
+              Earned multiple certifications in Artificial Intelligence.
+              Demonstrated continuous upskilling and adaptability to emerging technologies.  
+
+        </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>Email: <a href="mailto:riyarohilla112@gmail.com">riyarohilla112@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/Riya123rohilla" target="_blank" rel="noreferrer">github.com/Riya123rohilla</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/riya-rohilla-770306320/" target="_blank" rel="noreferrer">linkedin.com/in/riya-rohilla-</a></p>
+          </div>
+          <form id="contactForm" class="contact-form" autocomplete="off">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Send</button>
+            </div>
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-inner">
+      <p>© <span id="year"></span> Riya Rohilla — Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
